@@ -1,0 +1,258 @@
+.gyftup-admin {
+	--gyftup-ink: #121212;
+	--gyftup-muted: #4d4d4d;
+	--gyftup-line: #e2e2e2;
+	--gyftup-violet: #7b5cff;
+	--gyftup-soft: #f3f1ff;
+	color: var(--gyftup-ink);
+	max-width: 1200px;
+}
+.gyftup-admin__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 14px 16px;
+	margin: 20px 0 8px;
+	padding: 22px 26px;
+	border-radius: 24px;
+	background: var(--gyftup-ink);
+	color: #fff;
+}
+.gyftup-admin__head img {
+	width: 52px;
+	height: 40px;
+	padding: 8px 10px;
+	border-radius: 14px;
+	background: #fff;
+	object-fit: contain;
+}
+.gyftup-admin .gyftup-admin__head h1 {
+	margin: 0;
+	padding: 0;
+	color: #fff;
+	font-size: clamp(24px, 3vw, 32px);
+	font-weight: 800;
+	line-height: 1.2;
+	letter-spacing: -0.02em;
+}
+.gyftup-admin__head .gyftup-admin__pill {
+	margin-left: auto;
+}
+.gyftup-admin__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+	gap: 20px;
+	margin: 20px 0;
+}
+.gyftup-admin__card {
+	background: #fff;
+	border: 1px solid var(--gyftup-line);
+	border-radius: 20px;
+	padding: 26px 28px;
+	box-sizing: border-box;
+	min-width: 0;
+	box-shadow: 0 8px 24px rgba(18, 18, 18, 0.05);
+}
+.gyftup-admin__card + .gyftup-admin__card {
+	margin-top: 20px;
+}
+.gyftup-admin__grid > .gyftup-admin__card + .gyftup-admin__card {
+	margin-top: 0;
+}
+.gyftup-admin h2 {
+	margin: 0 0 14px;
+	color: var(--gyftup-ink);
+	font-size: 22px;
+	font-weight: 800;
+	line-height: 1.25;
+	letter-spacing: -0.02em;
+}
+.gyftup-admin h3 {
+	color: var(--gyftup-ink);
+	font-size: 16px;
+	font-weight: 700;
+}
+.gyftup-admin p,
+.gyftup-admin li,
+.gyftup-admin .description {
+	font-size: 15px;
+	line-height: 1.6;
+}
+.gyftup-admin .description {
+	color: var(--gyftup-muted);
+}
+.gyftup-admin__look,
+.gyftup-admin__version {
+	max-width: 900px;
+}
+.gyftup-admin__steps,
+.gyftup-admin__list {
+	margin: 0 0 20px;
+	padding: 0;
+	display: grid;
+	gap: 10px;
+}
+.gyftup-admin__steps {
+	list-style: none;
+	counter-reset: gyftup-step;
+}
+.gyftup-admin__steps li {
+	counter-increment: gyftup-step;
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+	margin: 0;
+}
+.gyftup-admin__steps li::before {
+	content: counter(gyftup-step);
+	flex: 0 0 28px;
+	height: 28px;
+	border-radius: 999px;
+	background: var(--gyftup-soft);
+	color: var(--gyftup-violet);
+	font-weight: 800;
+	font-size: 14px;
+	line-height: 28px;
+	text-align: center;
+}
+.gyftup-admin__list {
+	list-style: disc;
+	padding-left: 20px;
+}
+.gyftup-admin__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	align-items: center;
+}
+.gyftup-admin__inline {
+	display: inline;
+	margin: 0;
+}
+.gyftup-admin .button:not(.wp-picker-container .button),
+.gyftup-admin select,
+.gyftup-admin input[type="text"],
+.gyftup-admin input[type="number"] {
+	min-height: 48px;
+}
+.gyftup-admin select,
+.gyftup-admin input[type="text"],
+.gyftup-admin input[type="number"] {
+	border-color: var(--gyftup-line);
+	border-radius: 12px;
+}
+.gyftup-admin .button:not(.wp-picker-container .button) {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0 22px;
+	border: 1.5px solid var(--gyftup-ink);
+	border-radius: 999px;
+	background: #fff;
+	color: var(--gyftup-ink);
+	font-size: 15px;
+	font-weight: 700;
+}
+.gyftup-admin .button:not(.wp-picker-container .button):hover,
+.gyftup-admin .button:not(.wp-picker-container .button):focus {
+	border-color: var(--gyftup-violet);
+	background: var(--gyftup-soft);
+	color: var(--gyftup-ink);
+}
+.gyftup-admin .button.button-primary:not(.wp-picker-container .button) {
+	border-color: var(--gyftup-ink);
+	background: var(--gyftup-ink);
+	color: #fff;
+}
+.gyftup-admin .button.button-primary:not(.wp-picker-container .button):hover,
+.gyftup-admin .button.button-primary:not(.wp-picker-container .button):focus {
+	border-color: var(--gyftup-violet);
+	background: var(--gyftup-violet);
+	color: #fff;
+}
+.gyftup-admin .button.button-hero:not(.wp-picker-container .button) {
+	min-height: 56px;
+	padding: 0 32px;
+	font-size: 17px;
+}
+.gyftup-admin .button:not(.wp-picker-container .button):focus-visible {
+	outline: 3px solid var(--gyftup-violet);
+	outline-offset: 2px;
+	box-shadow: none;
+}
+.gyftup-admin .button:not(.wp-picker-container .button):disabled {
+	opacity: 0.55;
+}
+.gyftup-admin__pill {
+	display: inline-block;
+	padding: 6px 14px;
+	border-radius: 999px;
+	font-weight: 700;
+	font-size: 13px;
+}
+.gyftup-admin__pill.is-live {
+	background: #e6f4ea;
+	color: #1e6e34;
+}
+.gyftup-admin__pill.is-off {
+	background: #f0f0f1;
+	color: #50575e;
+}
+.gyftup-admin__warn {
+	color: #8a4b00;
+}
+.gyftup-admin .button.gyftup-admin__danger:not(.wp-picker-container .button) {
+	color: #b32d2e;
+	border-color: #b32d2e;
+}
+.gyftup-admin .button.gyftup-admin__danger:not(.wp-picker-container .button):hover,
+.gyftup-admin .button.gyftup-admin__danger:not(.wp-picker-container .button):focus {
+	background: #fcf0f1;
+	color: #b32d2e;
+	border-color: #b32d2e;
+}
+.gyftup-admin__code code {
+	font-size: 14px;
+	padding: 10px 14px;
+	border-radius: 10px;
+	background: var(--gyftup-soft);
+}
+.gyftup-admin__toggle {
+	display: inline-flex;
+	gap: 10px;
+	align-items: center;
+	min-height: 48px;
+}
+.gyftup-admin__toggle input {
+	width: 20px;
+	height: 20px;
+}
+.gyftup-admin__php {
+	margin-top: 16px;
+}
+.gyftup-admin__wait {
+	margin-top: 16px;
+	padding: 16px 18px;
+	border-radius: 16px;
+	background: var(--gyftup-soft);
+}
+.gyftup-admin__wait p {
+	margin: 0 0 12px;
+	font-weight: 600;
+}
+.gyftup-admin__wait p:only-child {
+	margin: 0;
+}
+@media (max-width: 782px) {
+	.gyftup-admin__head {
+		padding: 18px;
+		border-radius: 20px;
+	}
+	.gyftup-admin__card {
+		padding: 18px;
+	}
+	.gyftup-admin .form-table td,
+	.gyftup-admin .form-table th {
+		padding-left: 0;
+	}
+}

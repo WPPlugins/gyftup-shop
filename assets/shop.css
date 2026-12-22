@@ -1,0 +1,53 @@
+/* Gyftup Shop. Every rule is scoped to the plugin's own boxes, so the theme and other plugins are never touched. */
+.gyftup-shop {
+	box-sizing: border-box;
+	width: 100%;
+	margin-inline: auto;
+	min-width: 0;
+}
+.gyftup-shop *,
+.gyftup-shop *::before,
+.gyftup-shop *::after {
+	box-sizing: inherit;
+}
+.gyftup-shop__frame {
+	width: 100%;
+	min-width: 0;
+}
+.gyftup-shop__frame iframe {
+	display: block;
+	width: 100% !important;
+	max-width: 100%;
+	border: 0;
+}
+.gyftup-shop__link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 48px;
+	padding: 0 24px;
+	border-radius: 999px;
+	font-weight: 600;
+	text-decoration: none;
+}
+.gyftup-shop--button .gyftup-shop__frame {
+	display: inline-block;
+	width: auto;
+	min-width: 220px;
+	max-width: 100%;
+	vertical-align: top;
+}
+.gyftup-shop--card .gyftup-shop__frame {
+	max-width: 560px;
+}
+.gyftup-shop--editor .gyftup-shop__link {
+	opacity: 0.6;
+}
+.gyftup-shop-note {
+	padding: 12px 16px;
+	border: 1px dashed currentColor;
+	border-radius: 8px;
+}
+.gyftup-shop-basket[hidden] {
+	display: none !important;
+}

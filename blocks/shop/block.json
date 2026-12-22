@@ -1,0 +1,76 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "gyftup/shop",
+	"title": "Gyftup Shop",
+	"category": "widgets",
+	"icon": "cart",
+	"description": "Your Gyftup shop, one product or a Buy button.",
+	"keywords": [
+		"shop",
+		"store",
+		"buy",
+		"gyftup",
+		"basket"
+	],
+	"textdomain": "gyftup-shop",
+	"attributes": {
+		"item": {
+			"type": "number",
+			"default": 0
+		},
+		"style": {
+			"type": "string",
+			"default": ""
+		},
+		"match": {
+			"type": "string",
+			"default": ""
+		},
+		"mode": {
+			"type": "string",
+			"default": ""
+		},
+		"main": {
+			"type": "string",
+			"default": ""
+		},
+		"button": {
+			"type": "string",
+			"default": ""
+		},
+		"text": {
+			"type": "string",
+			"default": ""
+		},
+		"heading": {
+			"type": "string",
+			"default": ""
+		},
+		"card": {
+			"type": "string",
+			"default": ""
+		},
+		"radius": {
+			"type": "string",
+			"default": ""
+		},
+		"font": {
+			"type": "string",
+			"default": ""
+		},
+		"width": {
+			"type": "number",
+			"default": 0
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"editorScript": "gyftup-shop-editor",
+	"style": "gyftup-shop"
+}
